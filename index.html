@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio Técnico de Rodrigo Zanini Francucci - Especialista em Eficiência Comercial, CRM Governance, n8n Automações e Inteligência Artificial.">
+    <meta name="author" content="Rodrigo Zanini Francucci">
+    <title>Rodrigo Z. Francucci | RevOps & Sales Performance Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Background Grid Effect -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-accent">RZF</span>
+                <span class="logo-text">RevOps & Performance</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">Início</a>
+                <a href="#stack" class="nav-link">Arquitetura Stack</a>
+                <a href="#cases" class="nav-link">Business Cases</a>
+                <a href="#processos" class="nav-link">Playbooks</a>
+                <a href="#contato" class="btn btn-primary-nav">Fale Comigo</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Abrir menu" id="mobileToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-new">PORTFÓLIO TÉCNICO</div>
+                    <h1 class="hero-title">Rodrigo Zanini Francucci</h1>
+                    <h2 class="hero-subtitle"><span id="typing-text"></span><span class="cursor">|</span></h2>
+                    <p class="hero-description">
+                        Profissional com mais de 15 anos de experiência no desenho de estratégias Go-To-Market (GTM), governança de dados comerciais e otimização de funis B2B/B2C. Especialista na arquitetura de stacks tecnológicas de vendas, integração de fluxos automatizados de dados via n8n e aplicação de IA para escala de produtividade de times comerciais e aceleração de receita (Pipeline Velocity).
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#cases" class="btn btn-primary">Ver Cases de Sucesso</a>
+                        <a href="#contato" class="btn btn-secondary">Contato Direto</a>
+                    </div>
+                </div>
+
+                <!-- Interactive Hero Dashboard / Pipeline Widget -->
+                <div class="hero-visual">
+                    <div class="glass-card dashboard-widget">
+                        <div class="widget-header">
+                            <div class="widget-dot red"></div>
+                            <div class="widget-dot yellow"></div>
+                            <div class="widget-dot green"></div>
+                            <span class="widget-title">Pipeline Velocity Monitor</span>
+                        </div>
+                        <div class="widget-body">
+                            <!-- Visual Funnel Diagram -->
+                            <div class="funnel-container">
+                                <div class="funnel-stage stage-leads" style="--width: 100%">
+                                    <span class="stage-label">Tráfego & Leads</span>
+                                    <span class="stage-value">100%</span>
+                                </div>
+                                <div class="funnel-connector"></div>
+                                <div class="funnel-stage stage-mql" style="--width: 75%">
+                                    <span class="stage-label">MQL (Filtro n8n + IA)</span>
+                                    <span class="stage-value">75%</span>
+                                </div>
+                                <div class="funnel-connector"></div>
+                                <div class="funnel-stage stage-sql" style="--width: 48%">
+                                    <span class="stage-label">SQL (HubSpot CRM)</span>
+                                    <span class="stage-value">48%</span>
+                                </div>
+                                <div class="funnel-connector"></div>
+                                <div class="funnel-stage stage-won" style="--width: 28%">
+                                    <span class="stage-label">Fechados & Assinaturas</span>
+                                    <span class="stage-value">28%</span>
+                                </div>
+                            </div>
+                            <div class="funnel-caption">
+                                <span class="accent-dot"></span> Conversão geral impulsionada por automações e governança.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section (Grid) -->
+            <div class="container stats-container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Anos de Experiência GTM</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-prefix="R$ " data-target="5" data-suffix="M+">0</div>
+                        <div class="stat-label">Budget Gerenciado</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-prefix="+" data-target="30" data-suffix="%">0</div>
+                        <div class="stat-label">Crescimento de Base (Vitat)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-prefix="-" data-target="15" data-suffix="%">0</div>
+                        <div class="stat-label">Redução de Churn</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Competencies Section -->
+        <section id="stack" class="section stack-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">TECNOLOGIA & MÉTODOS</span>
+                    <h2 class="section-title">Arquitetura de Stack Tecnológica</h2>
+                    <p class="section-subtitle">Modelagem e implementação de ecossistemas comerciais integrados para eliminação de gargalos operacionais e otimização de receita.</p>
+                </div>
+
+                <div class="stack-grid">
+                    <!-- Card 1: CRM & Governance -->
+                    <div class="glass-card stack-card card-crm">
+                        <div class="stack-icon-wrapper">
+                            <!-- SVG Custom Icon CRM -->
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 1.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>CRM & Governance</h3>
+                        <p class="stack-focus-brand">HubSpot CRM Especialista</p>
+                        <ul class="stack-details">
+                            <li>Desenho de propriedades personalizadas e governança.</li>
+                            <li>Arquitetura de múltiplos pipelines integrados.</li>
+                            <li>Regras rígidas de transição de estágio.</li>
+                            <li>Lead Scoring avançado e automação de SLAs.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2: Automação & Integração -->
+                    <div class="glass-card stack-card card-automation">
+                        <div class="stack-icon-wrapper">
+                            <!-- SVG Custom Icon n8n/Automation -->
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>Automação & Integração</h3>
+                        <p class="stack-focus-brand">n8n, Webhooks & APIs</p>
+                        <ul class="stack-details">
+                            <li>Sincronização de dados de marketing em tempo real.</li>
+                            <li>Webhooks integrados para captação instantânea.</li>
+                            <li>Pipelines de dados personalizados conectando CRMs.</li>
+                            <li>Otimização de rotas de leads (Lead Routing).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3: IA Aplicada -->
+                    <div class="glass-card stack-card card-ai">
+                        <div class="stack-icon-wrapper">
+                            <!-- SVG Custom Icon AI -->
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM19 18H6c-2.21 0-4-1.79-4-4 0-2.05 1.53-3.76 3.56-3.97l1.07-.11.5-.95C8.08 7.14 9.94 6 12 6c2.62 0 4.88 1.86 5.39 4.43l.3 1.5 1.53.11c1.56.1 2.78 1.41 2.78 2.96 0 1.65-1.35 3-3 3z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>Inteligência Artificial</h3>
+                        <p class="stack-focus-brand">OpenAI & Anthropic APIs</p>
+                        <ul class="stack-details">
+                            <li>Enriquecimento automatizado de dados cadastrais.</li>
+                            <li>Sumarização inteligente de ligações e notas comerciais.</li>
+                            <li>Modelos de geração de cadências hiper-personalizadas.</li>
+                            <li>Triagem inteligente de intenção de compra.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 4: Data & Analytics -->
+                    <div class="glass-card stack-card card-analytics">
+                        <div class="stack-icon-wrapper">
+                            <!-- SVG Custom Icon Analytics -->
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>Data & Analytics</h3>
+                        <p class="stack-focus-brand">GA4, Looker Studio, BI</p>
+                        <ul class="stack-details">
+                            <li>Estruturação e acompanhamento de CAC, LTV e Churn.</li>
+                            <li>Análise de aging de pipeline (tempo em cada estágio).</li>
+                            <li>Dashboards executivos integrados com fontes múltiplas.</li>
+                            <li>Funis de conversão de mídia à venda real.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Cases Section -->
+        <section id="cases" class="section cases-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">BUSINESS CASES</span>
+                    <h2 class="section-title">Resultados de Impacto & Projetos</h2>
+                    <p class="section-subtitle">Casos práticos de estruturação comercial, aceleração de receita e governança de dados em grande escala.</p>
+                </div>
+
+                <!-- Case Dashboard Selector -->
+                <div class="cases-dashboard">
+                    <!-- Left Tab Navigation -->
+                    <div class="cases-navigation">
+                        <button class="case-tab-btn active" data-case="case1">
+                            <span class="case-btn-num">01</span>
+                            <div class="case-btn-text">
+                                <span class="case-btn-title">Clínicas Médicas</span>
+                                <span class="case-btn-meta">Majenta RevOps</span>
+                            </div>
+                        </button>
+                        <button class="case-tab-btn" data-case="case2">
+                            <span class="case-btn-num">02</span>
+                            <div class="case-btn-text">
+                                <span class="case-btn-title">Operação Omnichannel</span>
+                                <span class="case-btn-meta">RD Saúde (Expansão)</span>
+                            </div>
+                        </button>
+                        <button class="case-tab-btn" data-case="case3">
+                            <span class="case-btn-num">03</span>
+                            <div class="case-btn-text">
+                                <span class="case-btn-title">Saúde Digital B2B</span>
+                                <span class="case-btn-meta">Vitat (Growth/RevOps)</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Right Content Display Area -->
+                    <div class="cases-content-area">
+                        
+                        <!-- CASE 1 -->
+                        <div class="case-content active" id="case1">
+                            <div class="case-header-details">
+                                <div class="case-badge">Clínicas e Consultórios Médicos</div>
+                                <h3 class="case-title">Estruturação de RevOps e Escala de Receita</h3>
+                                <p class="case-origin"><strong>Contexto:</strong> Operação realizada via Majenta (Agência de Performance Comercial).</p>
+                            </div>
+                            
+                            <div class="case-grid">
+                                <div class="case-info">
+                                    <div class="case-block">
+                                        <h4><span class="block-icon challenge-icon"></span>O Desafio</h4>
+                                        <p>Falta de rastreabilidade de leads originados por mídia paga, desalinhamento crítico entre marketing e a recepção/vendedores da clínica, e alto tempo de resposta (SLA de primeiro contato quebrado).</p>
+                                    </div>
+                                    <div class="case-block">
+                                        <h4><span class="block-icon solution-icon"></span>A Solução Arquitetada</h4>
+                                        <ol class="solution-steps">
+                                            <li><strong>Implantação do HubSpot CRM:</strong> Mapeamento do funil completo do paciente, desde o clique no anúncio (Google/Meta) até o contrato recorrente.</li>
+                                            <li><strong>Fluxos Automatizados via n8n:</strong> Integração instantânea que alerta o time comercial via canais internos assim que o lead preenche o formulário, batendo o SLA de resposta rápida.</li>
+                                            <li><strong>Playbooks & Cadências:</strong> Criação de cadências inbound/outbound focadas em dados para guiar o time de vendas.</li>
+                                        </ol>
+                                    </div>
+                                </div>
+                                
+                                <div class="case-visual-panel">
+                                    <div class="case-metric-box">
+                                        <span class="metric-value">8+</span>
+                                        <span class="metric-desc">Contas Médicas Ativas com Previsibilidade e Forecast</span>
+                                    </div>
+                                    <!-- Dynamic SVG Animation: n8n Flow representation -->
+                                    <div class="automation-flow-visual">
+                                        <h5>Arquitetura da Automação (n8n + HubSpot)</h5>
+                                        <svg class="flow-svg" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+                                            <!-- Connections -->
+                                            <path d="M60,60 H340" stroke="#1c2c4c" stroke-width="3" stroke-dasharray="6,6" />
+                                            <!-- Moving packet animation -->
+                                            <circle cx="60" cy="60" r="5" fill="#ff7a59">
+                                                <animate attributeName="cx" values="60;140;220;300;340" dur="4s" repeatCount="indefinite" />
+                                            </circle>
+                                            
+                                            <!-- Nodes -->
+                                            <!-- Lead Source -->
+                                            <g transform="translate(60, 60)">
+                                                <circle r="25" fill="#0c162d" stroke="#e24a8d" stroke-width="2" />
+                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">Ads/Web</text>
+                                            </g>
+                                            <!-- n8n Automation Engine -->
+                                            <g transform="translate(140, 60)">
+                                                <circle r="25" fill="#0c162d" stroke="#e24a8d" stroke-width="2" />
+                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">n8n Engine</text>
+                                            </g>
+                                            <!-- AI Enrichment -->
+                                            <g transform="translate(220, 60)">
+                                                <circle r="25" fill="#0c162d" stroke="#00f2fe" stroke-width="2" />
+                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">AI Agent</text>
+                                            </g>
+                                            <!-- HubSpot CRM -->
+                                            <g transform="translate(300, 60)">
+                                                <circle r="25" fill="#0c162d" stroke="#ff7a59" stroke-width="2" />
+                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">HubSpot</text>
+                                            </g>
+                                            <!-- Alert Sales -->
+                                            <g transform="translate(340, 60)">
+                                                <circle r="15" fill="#0c162d" stroke="#00ff66" stroke-width="1.5" />
+                                                <text text-anchor="middle" y="3" font-size="6" fill="#fff">Comercial</text>
+                                            </g>
+                                        </svg>
+                                        <div class="flow-tags">
+                                            <span>Webhook Captura</span>
+                                            <span>Triagem por IA</span>
+                                            <span>CRM Sincronizado</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CASE 2 -->
+                        <div class="case-content" id="case2">
+                            <div class="case-header-details">
+                                <div class="case-badge">RD Saúde (Nacional)</div>
+                                <h3 class="case-title">Governança de Receita & Otimização Omnichannel</h3>
+                                <p class="case-origin"><strong>Contexto:</strong> Atuação como Coordenador de Expansão e Revenue Operations na RD Saúde.</p>
+                            </div>
+                            
+                            <div class="case-grid">
+                                <div class="case-info">
+                                    <div class="case-block">
+                                        <h4><span class="block-icon challenge-icon"></span>O Desafio</h4>
+                                        <p>Gerenciar a eficiência de margem, o ROI de expansão física e a conversão de vendas em uma operação de alta complexidade com mais de 2.200 pontos de venda (PDVs).</p>
+                                    </div>
+                                    <div class="case-block">
+                                        <h4><span class="block-icon solution-icon"></span>A Solução Arquitetada</h4>
+                                        <ol class="solution-steps">
+                                            <li><strong>Governança de Budget de R$ 5M:</strong> Implementação de relatórios analíticos de performance segregados por geografia, acelerando a tomada de decisão regional.</li>
+                                            <li><strong>Omnichannel Real-Time:</strong> Integração de dados de canais de mídia paga e tráfego orgânico digital com os resultados físicos locais de cada PDV.</li>
+                                            <li><strong>Alinhamento Transversal:</strong> Implantação de SLAs rígidos entre Vendas, Operações e Marketing para o GTM (Go-To-Market) de novas filiais.</li>
+                                        </ol>
+                                    </div>
+                                </div>
+                                
+                                <div class="case-visual-panel">
+                                    <div class="case-metric-box">
+                                        <span class="metric-value">R$ 5M</span>
+                                        <span class="metric-desc">Budget Controlado com Foco Absoluto em Margem e ROI</span>
+                                    </div>
+                                    <div class="case-metric-box accent-box">
+                                        <span class="metric-value">2.200+</span>
+                                        <span class="metric-desc">PDVs Integrados na Análise Geográfica</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CASE 3 -->
+                        <div class="case-content" id="case3">
+                            <div class="case-header-details">
+                                <div class="case-badge">Vitat (Grupo RD)</div>
+                                <h3 class="case-title">Tração de Crescimento e Retenção B2B/B2C</h3>
+                                <p class="case-origin"><strong>Contexto:</strong> Atuação como Líder de Growth e RevOps na Vitat (Plataforma de Saúde Digital).</p>
+                            </div>
+                            
+                            <div class="case-grid">
+                                <div class="case-info">
+                                    <div class="case-block">
+                                        <h4><span class="block-icon challenge-icon"></span>O Desafio</h4>
+                                        <p>Acelerar a aquisição de novos usuários digitais altamente qualificados e estruturar a retenção e atração de canais B2B corporativos recorrentes (assinatura), reduzindo a taxa de cancelamento (churn).</p>
+                                    </div>
+                                    <div class="case-block">
+                                        <h4><span class="block-icon solution-icon"></span>A Solução Arquitetada</h4>
+                                        <ol class="solution-steps">
+                                            <li><strong>Otimização de Conversão Digital:</strong> Análise aprofundada de funil digital de aquisição por coortes e segmentação de campanhas de performance baseada em LTV.</li>
+                                            <li><strong>Pipeline B2B Corporativo:</strong> Modelagem completa da prospecção de parcerias empresariais recorrentes (Corporate Wellness).</li>
+                                            <li><strong>Rituais de Previsibilidade:</strong> Pipeline reviews e previsões preditivas para identificar atritos antes que gerassem evasão (churn).</li>
+                                        </ol>
+                                    </div>
+                                </div>
+                                
+                                <div class="case-visual-panel">
+                                    <div class="case-metric-box">
+                                        <span class="metric-value">+30%</span>
+                                        <span class="metric-desc">Crescimento de Usuários Qualificados em 24 meses</span>
+                                    </div>
+                                    <div class="case-metric-box accent-box2">
+                                        <span class="metric-value">-15%</span>
+                                        <span class="metric-desc">Redução na Taxa de Churn & Elevação de LTV Médio</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Processes (Playbooks) Section -->
+        <section id="processos" class="section processes-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">EXECUÇÃO E ROTINA</span>
+                    <h2 class="section-title">Playbooks & Processos Padronizados</h2>
+                    <p class="section-subtitle">Como garanto a escala e a previsibilidade: rituais práticos aplicados na governança semanal de receita.</p>
+                </div>
+
+                <div class="processes-flow">
+                    <!-- Step 1 -->
+                    <div class="process-step">
+                        <div class="process-num">01</div>
+                        <div class="process-main-card glass-card">
+                            <div class="process-card-header">
+                                <h3>Data Audit Semanal</h3>
+                                <span class="process-badge badge-red">Integridade de Dados</span>
+                            </div>
+                            <p class="process-description">Auditoria sistemática de integridade dentro do CRM. Garante que os executivos de vendas preencham os campos-chave (motivos de perda, aging de negócios e tarefas futuras).</p>
+                            <div class="process-detail-toggle">Ver Impacto Operacional &rarr;</div>
+                            <div class="process-expanded-content">
+                                <p><strong>Impacto:</strong> Eliminação do "funil fantasma". Ao forçar a limpeza semanal de negócios inativos e preenchimento de campos de perda, o forecast de fechamento passa a representar a realidade, otimizando em até 25% a precisão das metas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connector Line -->
+                    <div class="process-connector"></div>
+
+                    <!-- Step 2 -->
+                    <div class="process-step">
+                        <div class="process-num">02</div>
+                        <div class="process-main-card glass-card">
+                            <div class="process-card-header">
+                                <h3>Cultura de Testes A/B</h3>
+                                <span class="process-badge badge-purple">Experimentação</span>
+                            </div>
+                            <p class="process-description">Condução regular de experimentos científicos nos discursos de abordagem (inbound e outbound), canais e ferramentas de enriquecimento de contatos.</p>
+                            <div class="process-detail-toggle">Ver Impacto Operacional &rarr;</div>
+                            <div class="process-expanded-content">
+                                <p><strong>Impacto:</strong> Testagem prática de taxas de abertura de e-mails, conversão de mensagens de WhatsApp e taxa de conexões telefônicas. Somente as cadências comprovadamente mais eficientes são escaladas, evitando desgaste de leads.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connector Line -->
+                    <div class="process-connector"></div>
+
+                    <!-- Step 3 -->
+                    <div class="process-step">
+                        <div class="process-num">03</div>
+                        <div class="process-main-card glass-card">
+                            <div class="process-card-header">
+                                <h3>Rituais de Forecast</h3>
+                                <span class="process-badge badge-blue">Previsibilidade</span>
+                            </div>
+                            <p class="process-description">Alinhamentos quinzenais estruturados com as lideranças comerciais para revisar pipelines de fechamento, usando histórico estatístico em vez do "feeling" do vendedor.</p>
+                            <div class="process-detail-toggle">Ver Impacto Operacional &rarr;</div>
+                            <div class="process-expanded-content">
+                                <p><strong>Impacto:</strong> Decisões táticas baseadas no pipeline real. Identificação de gargalos operacionais antes do fim do mês, permitindo reações rápidas como injeção de leads de marketing ou alteração de foco comercial.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="section contact-section">
+            <div class="container">
+                <div class="contact-card glass-card">
+                    <div class="contact-grid">
+                        <div class="contact-info-panel">
+                            <span class="section-tag">VAMOS CONVERSAR?</span>
+                            <h2 class="contact-title">Acelere a eficiência comercial da sua operação</h2>
+                            <p class="contact-text">
+                                Estou pronto para ajudar a modelar seus pipelines no HubSpot, criar integrações ágeis com n8n, aplicar IA para escalar sua prospecção ou estruturar seus relatórios comerciais.
+                            </p>
+                            <div class="contact-location">
+                                <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                São Paulo, SP (Atuação Presencial & Híbrida / Remota)
+                            </div>
+                        </div>
+                        
+                        <div class="contact-actions-panel">
+                            <!-- Action buttons -->
+                            <div class="contact-buttons-list">
+                                <!-- WhatsApp direct -->
+                                <a href="https://wa.me/5511988447008" target="_blank" rel="noopener" class="contact-item-btn wa-btn">
+                                    <div class="contact-btn-icon">
+                                        <!-- WhatsApp SVG Icon -->
+                                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.968C16.644 1.97 14.178 1.01 11.55 1.01c-5.442 0-9.866 4.372-9.87 9.802 0 1.714.453 3.39 1.31 4.88L2.012 21.6l6.035-1.573c.01-.01.01-.01 0 0z"/></svg>
+                                    </div>
+                                    <div class="contact-btn-details">
+                                        <span class="btn-meta">Falar no WhatsApp</span>
+                                        <span class="btn-value">(11) 98844-7008</span>
+                                    </div>
+                                </a>
+
+                                <!-- Email direct -->
+                                <a href="mailto:ro.francucci@gmail.com" class="contact-item-btn email-btn">
+                                    <div class="contact-btn-icon">
+                                        <!-- Email SVG Icon -->
+                                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                                    </div>
+                                    <div class="contact-btn-details">
+                                        <span class="btn-meta">Enviar E-mail</span>
+                                        <span class="btn-value">ro.francucci@gmail.com</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Copy quick tool -->
+                            <div class="copy-utilities">
+                                <button class="btn btn-copy" id="copyEmail" data-clipboard="ro.francucci@gmail.com">
+                                    <span>Copiar E-mail</span>
+                                    <span class="copy-toast" id="toastEmail">Copiado!</span>
+                                </button>
+                                <button class="btn btn-copy" id="copyPhone" data-clipboard="(11) 98844-7008">
+                                    <span>Copiar Celular</span>
+                                    <span class="copy-toast" id="toastPhone">Copiado!</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Rodrigo Zanini Francucci. Todos os direitos reservados.</p>
+            <p class="footer-tech-stack">Construído em HTML5, CSS3 e Javascript Puro</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
