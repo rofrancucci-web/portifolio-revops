@@ -66,36 +66,66 @@
                 <div class="hero-visual">
                     <div class="glass-card dashboard-widget">
                         <div class="widget-header">
-                            <div class="widget-dot red"></div>
-                            <div class="widget-dot yellow"></div>
-                            <div class="widget-dot green"></div>
-                            <span class="widget-title">Pipeline Velocity Monitor</span>
+                            <div class="widget-header-left">
+                                <div class="widget-dot red"></div>
+                                <div class="widget-dot yellow"></div>
+                                <div class="widget-dot green"></div>
+                            </div>
+                            <div class="widget-tabs">
+                                <button class="widget-tab-btn active" data-widget-tab="funnel">Funil</button>
+                                <button class="widget-tab-btn" data-widget-tab="live-crm">Live CRM</button>
+                            </div>
                         </div>
                         <div class="widget-body">
-                            <!-- Visual Funnel Diagram -->
-                            <div class="funnel-container">
-                                <div class="funnel-stage stage-leads" style="--width: 100%">
-                                    <span class="stage-label">Tráfego & Leads</span>
-                                    <span class="stage-value">100%</span>
+                            <!-- View 1: Funnel -->
+                            <div class="widget-view active" id="widget-funnel">
+                                <div class="funnel-container">
+                                    <div class="funnel-stage stage-leads" style="--width: 100%">
+                                        <span class="stage-label">Tráfego & Leads</span>
+                                        <span class="stage-value">100%</span>
+                                    </div>
+                                    <div class="funnel-connector"></div>
+                                    <div class="funnel-stage stage-mql" style="--width: 75%">
+                                        <span class="stage-label">MQL (Filtro n8n + IA)</span>
+                                        <span class="stage-value">75%</span>
+                                    </div>
+                                    <div class="funnel-connector"></div>
+                                    <div class="funnel-stage stage-sql" style="--width: 48%">
+                                        <span class="stage-label">SQL (HubSpot CRM)</span>
+                                        <span class="stage-value">48%</span>
+                                    </div>
+                                    <div class="funnel-connector"></div>
+                                    <div class="funnel-stage stage-won" style="--width: 28%">
+                                        <span class="stage-label">Fechados & Assinaturas</span>
+                                        <span class="stage-value">28%</span>
+                                    </div>
                                 </div>
-                                <div class="funnel-connector"></div>
-                                <div class="funnel-stage stage-mql" style="--width: 75%">
-                                    <span class="stage-label">MQL (Filtro n8n + IA)</span>
-                                    <span class="stage-value">75%</span>
-                                </div>
-                                <div class="funnel-connector"></div>
-                                <div class="funnel-stage stage-sql" style="--width: 48%">
-                                    <span class="stage-label">SQL (HubSpot CRM)</span>
-                                    <span class="stage-value">48%</span>
-                                </div>
-                                <div class="funnel-connector"></div>
-                                <div class="funnel-stage stage-won" style="--width: 28%">
-                                    <span class="stage-label">Fechados & Assinaturas</span>
-                                    <span class="stage-value">28%</span>
+                                <div class="funnel-caption">
+                                    <span class="accent-dot"></span> Conversão geral impulsionada por automações e governança.
                                 </div>
                             </div>
-                            <div class="funnel-caption">
-                                <span class="accent-dot"></span> Conversão geral impulsionada por automações e governança.
+                            
+                            <!-- View 2: Live CRM Simulation -->
+                            <div class="widget-view" id="widget-live-crm">
+                                <div class="crm-simulation">
+                                    <div class="crm-column">
+                                        <div class="crm-col-header">Lead Novo</div>
+                                        <div class="crm-cards-area" id="crm-lead-area">
+                                            <!-- Dynamically animated in JS -->
+                                        </div>
+                                    </div>
+                                    <div class="crm-column">
+                                        <div class="crm-col-header">Em Triagem</div>
+                                        <div class="crm-cards-area" id="crm-enriched-area"></div>
+                                    </div>
+                                    <div class="crm-column">
+                                        <div class="crm-col-header">Fechado 🏆</div>
+                                        <div class="crm-cards-area" id="crm-won-area"></div>
+                                    </div>
+                                </div>
+                                <div class="funnel-caption">
+                                    <span class="accent-dot" style="background-color: var(--accent-ai)"></span> Simulação do pipeline de qualificação inteligente.
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -281,45 +311,47 @@
                                     <!-- Dynamic SVG Animation: n8n Flow representation -->
                                     <div class="automation-flow-visual">
                                         <h5>Arquitetura da Automação (n8n + HubSpot)</h5>
+                                        <p class="flow-tip-text">💡 Clique nos nós do fluxo para inspecionar a operação:</p>
                                         <svg class="flow-svg" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
                                             <!-- Connections -->
-                                            <path d="M60,60 H340" stroke="#1c2c4c" stroke-width="3" stroke-dasharray="6,6" />
+                                            <path d="M50,60 H350" stroke="#1c2c4c" stroke-width="3" stroke-dasharray="6,6" />
                                             <!-- Moving packet animation -->
-                                            <circle cx="60" cy="60" r="5" fill="#ff7a59">
-                                                <animate attributeName="cx" values="60;140;220;300;340" dur="4s" repeatCount="indefinite" />
+                                            <circle cx="50" cy="60" r="5" fill="#ff7a59">
+                                                <animate attributeName="cx" values="50;125;200;275;350" dur="4s" repeatCount="indefinite" />
                                             </circle>
                                             
                                             <!-- Nodes -->
                                             <!-- Lead Source -->
-                                            <g transform="translate(60, 60)">
-                                                <circle r="25" fill="#0c162d" stroke="#e24a8d" stroke-width="2" />
-                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">Ads/Web</text>
+                                            <g class="flow-node active" data-node="lead" transform="translate(50, 60)" style="cursor: pointer;">
+                                                <circle class="node-bg" r="22" fill="#0c162d" stroke="#e24a8d" stroke-width="2" />
+                                                <text text-anchor="middle" y="3" font-size="7" fill="#fff" font-weight="bold">Ads/Web</text>
                                             </g>
                                             <!-- n8n Automation Engine -->
-                                            <g transform="translate(140, 60)">
-                                                <circle r="25" fill="#0c162d" stroke="#e24a8d" stroke-width="2" />
-                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">n8n Engine</text>
+                                            <g class="flow-node" data-node="n8n" transform="translate(125, 60)" style="cursor: pointer;">
+                                                <circle class="node-bg" r="22" fill="#0c162d" stroke="#e24a8d" stroke-width="2" />
+                                                <text text-anchor="middle" y="3" font-size="7" fill="#fff" font-weight="bold">n8n Engine</text>
                                             </g>
                                             <!-- AI Enrichment -->
-                                            <g transform="translate(220, 60)">
-                                                <circle r="25" fill="#0c162d" stroke="#00f2fe" stroke-width="2" />
-                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">AI Agent</text>
+                                            <g class="flow-node" data-node="ai" transform="translate(200, 60)" style="cursor: pointer;">
+                                                <circle class="node-bg" r="22" fill="#0c162d" stroke="#00f2fe" stroke-width="2" />
+                                                <text text-anchor="middle" y="3" font-size="7" fill="#fff" font-weight="bold">AI Agent</text>
                                             </g>
                                             <!-- HubSpot CRM -->
-                                            <g transform="translate(300, 60)">
-                                                <circle r="25" fill="#0c162d" stroke="#ff7a59" stroke-width="2" />
-                                                <text text-anchor="middle" y="4" font-size="8" fill="#fff" font-weight="bold">HubSpot</text>
+                                            <g class="flow-node" data-node="hubspot" transform="translate(275, 60)" style="cursor: pointer;">
+                                                <circle class="node-bg" r="22" fill="#0c162d" stroke="#ff7a59" stroke-width="2" />
+                                                <text text-anchor="middle" y="3" font-size="7" fill="#fff" font-weight="bold">HubSpot</text>
                                             </g>
                                             <!-- Alert Sales -->
-                                            <g transform="translate(340, 60)">
-                                                <circle r="15" fill="#0c162d" stroke="#00ff66" stroke-width="1.5" />
-                                                <text text-anchor="middle" y="3" font-size="6" fill="#fff">Comercial</text>
+                                            <g class="flow-node" data-node="sales" transform="translate(350, 60)" style="cursor: pointer;">
+                                                <circle class="node-bg" r="20" fill="#0c162d" stroke="#00ff66" stroke-width="1.5" />
+                                                <text text-anchor="middle" y="3" font-size="6" fill="#fff" font-weight="bold">WhatsApp</text>
                                             </g>
                                         </svg>
-                                        <div class="flow-tags">
-                                            <span>Webhook Captura</span>
-                                            <span>Triagem por IA</span>
-                                            <span>CRM Sincronizado</span>
+                                        
+                                        <!-- Tooltip area -->
+                                        <div class="node-tooltip-box" id="flowTooltip">
+                                            <div class="tooltip-title">Origem do Lead (Ads/Web)</div>
+                                            <div class="tooltip-desc">O lead clica no anúncio no Meta/Google e preenche o formulário. O webhook envia os dados instantaneamente em JSON para processamento.</div>
                                         </div>
                                     </div>
                                 </div>
@@ -355,9 +387,55 @@
                                         <span class="metric-value">R$ 5M</span>
                                         <span class="metric-desc">Budget Controlado com Foco Absoluto em Margem e ROI</span>
                                     </div>
-                                    <div class="case-metric-box accent-box">
-                                        <span class="metric-value">2.200+</span>
-                                        <span class="metric-desc">PDVs Integrados na Análise Geográfica</span>
+                                    
+                                    <!-- Interactive Bar Chart (ROI by Region) -->
+                                    <div class="glass-card chart-card">
+                                        <div class="chart-header">
+                                            <h5>ROI de Expansão por Região</h5>
+                                            <span class="chart-helper">Passe o mouse nas barras</span>
+                                        </div>
+                                        <div class="bar-chart-container">
+                                            <div class="chart-bar-wrapper">
+                                                <div class="chart-bar-bg">
+                                                    <div class="chart-bar-fill" style="--target-height: 85%; --bar-color: var(--accent-analytics)">
+                                                        <span class="chart-bar-tooltip">ROI: 3.4x</span>
+                                                    </div>
+                                                </div>
+                                                <span class="chart-bar-label">Sudeste</span>
+                                            </div>
+                                            <div class="chart-bar-wrapper">
+                                                <div class="chart-bar-bg">
+                                                    <div class="chart-bar-fill" style="--target-height: 68%; --bar-color: var(--accent-hubspot)">
+                                                        <span class="chart-bar-tooltip">ROI: 2.5x</span>
+                                                    </div>
+                                                </div>
+                                                <span class="chart-bar-label">Sul</span>
+                                            </div>
+                                            <div class="chart-bar-wrapper">
+                                                <div class="chart-bar-bg">
+                                                    <div class="chart-bar-fill" style="--target-height: 55%; --bar-color: var(--accent-n8n)">
+                                                        <span class="chart-bar-tooltip">ROI: 2.1x</span>
+                                                    </div>
+                                                </div>
+                                                <span class="chart-bar-label">Nordeste</span>
+                                            </div>
+                                            <div class="chart-bar-wrapper">
+                                                <div class="chart-bar-bg">
+                                                    <div class="chart-bar-fill" style="--target-height: 48%; --bar-color: var(--accent-hubspot)">
+                                                        <span class="chart-bar-tooltip">ROI: 1.8x</span>
+                                                    </div>
+                                                </div>
+                                                <span class="chart-bar-label">Centro-O.</span>
+                                            </div>
+                                            <div class="chart-bar-wrapper">
+                                                <div class="chart-bar-bg">
+                                                    <div class="chart-bar-fill" style="--target-height: 38%; --bar-color: var(--accent-ai)">
+                                                        <span class="chart-bar-tooltip">ROI: 1.4x</span>
+                                                    </div>
+                                                </div>
+                                                <span class="chart-bar-label">Norte</span>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -392,9 +470,44 @@
                                         <span class="metric-value">+30%</span>
                                         <span class="metric-desc">Crescimento de Usuários Qualificados em 24 meses</span>
                                     </div>
-                                    <div class="case-metric-box accent-box2">
-                                        <span class="metric-value">-15%</span>
-                                        <span class="metric-desc">Redução na Taxa de Churn & Elevação de LTV Médio</span>
+                                    
+                                    <!-- Interactive Line Chart (Churn Reduction Trend) -->
+                                    <div class="glass-card chart-card">
+                                        <div class="chart-header">
+                                            <h5>Evolução de Retenção & Churn</h5>
+                                            <span class="chart-helper" style="color: var(--accent-ai)">Churn reduziu de 15% para 6%</span>
+                                        </div>
+                                        <div class="line-chart-container">
+                                            <svg class="line-chart-svg" viewBox="0 0 200 90" xmlns="http://www.w3.org/2000/svg">
+                                                <defs>
+                                                    <linearGradient id="chartGlow" x1="0" y1="0" x2="0" y2="1">
+                                                        <stop offset="0%" stop-color="var(--accent-ai)" stop-opacity="0.3"/>
+                                                        <stop offset="100%" stop-color="var(--accent-ai)" stop-opacity="0.0"/>
+                                                    </linearGradient>
+                                                </defs>
+                                                <!-- Grid lines -->
+                                                <line x1="10" y1="10" x2="190" y2="10" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                                                <line x1="10" y1="45" x2="190" y2="45" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                                                <line x1="10" y1="80" x2="190" y2="80" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                                                <!-- Glowing area under curve -->
+                                                <path d="M10,75 Q60,70 100,45 T190,15 L190,80 L10,80 Z" fill="url(#chartGlow)" />
+                                                <!-- The line curve itself -->
+                                                <path class="chart-curve" d="M10,75 Q60,70 100,45 T190,15" fill="none" stroke="var(--accent-ai)" stroke-width="2.5" />
+                                                <!-- Interactive Dots with tooltips -->
+                                                <g class="chart-dot-group">
+                                                    <circle cx="10" cy="75" r="4.5" fill="var(--accent-ai)" stroke="#07090e" stroke-width="1.5" />
+                                                    <text x="12" y="66" font-size="5.5" fill="var(--text-secondary)">Mês 1 (15%)</text>
+                                                </g>
+                                                <g class="chart-dot-group">
+                                                    <circle cx="100" cy="45" r="4.5" fill="var(--accent-ai)" stroke="#07090e" stroke-width="1.5" />
+                                                    <text x="100" y="36" font-size="5.5" fill="var(--text-secondary)" text-anchor="middle">Mês 12 (10%)</text>
+                                                </g>
+                                                <g class="chart-dot-group">
+                                                    <circle cx="190" cy="15" r="4.5" fill="#fff" stroke="var(--accent-ai)" stroke-width="2" />
+                                                    <text x="180" y="27" font-size="5.5" fill="#fff" font-weight="bold" text-anchor="end">Mês 24 (6%)</text>
+                                                </g>
+                                            </svg>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
